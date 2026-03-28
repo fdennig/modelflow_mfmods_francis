@@ -1,6 +1,7 @@
 # \# MFMod in Modelflow
 
-
+# Important detail on Add factors
+- This only happens if the model was built with add_add_factor=True (so the CALC_ADD_FACTOR formulas exist in the model). If the model doesn't have these formulas, self.split_calc_add_factor will be False and the post-solve step is skipped entirely.
 
 This repository houses macrostructural models produced for various clients, as well as a webified version of the Manual "The World Bank's MFMod Framework and Modelflow", that explains in detail how to use the ModelFlow python package with the macroeconomic models of the World Bank.
 
